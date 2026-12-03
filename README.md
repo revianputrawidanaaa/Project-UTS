@@ -3,12 +3,26 @@
 # Sistem Penjualan Pulsa
 
 # Latar Belakang
-Konter Berkah Pulsa adalah usaha kecil yang menjual pulsa dari berbagai operator seperti Telkomsel, Indosat, XL, Tri, dan Smartfren. Selama ini pencatatan penjualan dilakukan secara manual di buku. Cara tersebut rawan salah hitung harga dan kembalian, salah ketik nomor HP pelanggan, serta menyulitkan pemilik ketika ingin mengetahui omzet. Saldo modal pulsa juga sering tidak terpantau, sehingga penjual baru sadar saldonya habis saat pelanggan sudah menunggu.
-Untuk mengatasi masalah tersebut, dibuat program kasir sederhana berbasis Java yang berjalan di console. Program ini:
-•	menghitung harga jual secara otomatis (nominal pulsa + biaya admin - diskon),
-•	memvalidasi nomor HP dan uang pembayaran,
-•	memantau saldo modal konter setiap kali ada penjualan,
-•	merekap seluruh transaksi menjadi laporan omzet.
+Pulsa telepon seluler masih menjadi kebutuhan sehari-hari masyarakat, terutama bagi pengguna yang belum memakai paket data berlangganan atau yang membutuhkan isi ulang secara mendadak. Kebutuhan ini membuat konter pulsa kecil tetap ramai, dengan transaksi yang berulang sepanjang hari dalam nominal yang relatif kecil.
+
+Pada usaha sekecil itu, pencatatan sering masih dilakukan secara manual di buku atau hanya mengandalkan ingatan. Cara ini mudah menimbulkan kesalahan, mulai dari salah menghitung harga dan kembalian, salah mengetik nomor tujuan, sampai kesulitan merekap pendapatan. Pemilik juga sering tidak mengetahui sisa saldo modalnya dengan tepat, sehingga saldo bisa habis ketika pelanggan sedang menunggu.
+
+Kesalahan-kesalahan tersebut dapat dikurangi dengan program komputer yang mengerjakan perhitungan dan pemeriksaan data secara otomatis. Karena itu, pada proyek UTS Algoritma Pemrograman ini dibuat sistem penjualan pulsa sederhana berbasis Java yang berjalan di console, sekaligus sebagai sarana menerapkan konsep dasar algoritma seperti percabangan, perulangan, array, dan fungsi.
+
+# Studi Kasus
+Studi kasus yang digunakan adalah Konter Berkah Pulsa, sebuah konter pulsa kecil yang dijaga satu orang. Konter ini menjual pulsa dari lima operator, yaitu Telkomsel, Indosat, XL, Tri, dan Smartfren, dengan lima pilihan nominal: Rp 5.000, Rp 10.000, Rp 20.000, Rp 50.000, dan Rp 100.000. Pelanggan datang menyebutkan operator, nominal, dan nomor HP tujuan, lalu membayar tunai.
+
+Saat ini penjaga mencatat setiap penjualan di buku, sedangkan harga dan kembalian dihitung secara manual. Pemilik baru mengetahui omzet setelah menjumlahkan catatan satu per satu, dan saldo modal pulsa baru dicek setelah ada pelanggan yang gagal dilayani.
+
+Aturan penjualan di konter ini adalah sebagai berikut:
+Pulsa Rp 5.000: biaya admin Rp 1.000, tanpa diskon.
+Pulsa Rp 10.000: biaya admin Rp 1.500, tanpa diskon.
+Pulsa Rp 20.000: biaya admin Rp 2.000, tanpa diskon.
+Pulsa Rp 50.000: biaya admin Rp 2.500, diskon 50% dari biaya admin (Rp 1.250).
+Pulsa Rp 100.000: biaya admin Rp 3.000, gratis biaya admin.
+Harga yang dibayar pelanggan adalah nominal pulsa ditambah biaya admin dikurangi diskon. Saldo awal konter adalah Rp 500.000 dan berkurang sebesar nominal setiap pulsa terjual. Pemilik dapat menambah saldo (kulakan) sebesar Rp 10.000 sampai Rp 10.000.000 dengan batas saldo maksimum Rp 20.000.000.
+
+Dari kondisi tersebut, sistem yang dibuat harus mampu menghitung harga dan kembalian otomatis, memeriksa nomor HP (diawali 08, 10 sampai 13 digit) dan uang pembayaran, memantau saldo konter, serta menampilkan laporan penjualan. Sebagai batasan, riwayat transaksi disimpan di memori untuk maksimal 100 transaksi dan tidak disimpan ke file.
 
 # ALGORITMA SISTEM PENJUALAN PULSA KONTER BERKAH PULSA
 ```
